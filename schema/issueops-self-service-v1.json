@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "issueops-self-service-schema-v1",
-  "title": "Strimzi IssueOps Self-Service Schema",
+  "title": "gx-recon IssueOps Self-Service Schema",
   "description": "Catalog of IssueOps shown in the self-service portal",
   "type": "array",
   "items": {
@@ -26,10 +26,9 @@
         "type": "string",
         "description": "Category of the IssueOps Action",
         "enum": [
-          "topics-users",
-          "connect",
-          "cluster",
-          "integration"
+          "validation",
+          "evidence",
+          "purge"
         ]
       },
       "description": {
@@ -38,7 +37,7 @@
       },
       "description_es": {
         "type": "string",
-        "description": "Spanish description, used by the Quir\u00f3nsalud variant"
+        "description": "Spanish description, used by the Quirónsalud variant"
       },
       "enabled": {
         "type": "boolean",

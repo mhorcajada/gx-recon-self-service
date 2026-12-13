@@ -4,125 +4,97 @@
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "topics-users",
-    "description": "Create a KafkaTopic on kafka-cluster: partitions, retention.ms and cleanup.policy.",
-    "description_es": "Crea un KafkaTopic en kafka-cluster: particiones, retention.ms y cleanup.policy.",
+    "category": "validation",
+    "description": "Same run as the daily validation of the gx-recon pair (PostgreSQL against MongoDB Atlas). Its PASSED run can be purged.",
+    "description_es": "La misma validación que la diaria del par gx-recon (PostgreSQL frente a MongoDB Atlas). Su run PASSED es el que se puede purgar.",
     "enabled": true,
-    "icon": "MessagesSquare",
-    "issueFormTemplate": "kafka-topic.yml",
-    "label": "kafka-topic",
-    "name": "Kafka Topic"
+    "icon": "ShieldCheck",
+    "issueFormTemplate": "gx-recon-validate.yml",
+    "label": "gx-recon-validate",
+    "name": "Default validation"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "topics-users",
-    "description": "User with tls or scram-sha-512 authentication, simple ACLs and quotas.",
-    "description_es": "Usuario con autenticación tls o scram-sha-512, ACLs simple y cuotas.",
-    "enabled": false,
-    "icon": "KeyRound",
-    "issueFormTemplate": "kafka-user.yml",
-    "label": "kafka-user",
-    "name": "Kafka User"
+    "category": "validation",
+    "description": "Records created on one closed UTC day, on gx-recon or a pair with a time window (ADLS, Kafka).",
+    "description_es": "Registros creados en un día UTC cerrado, en gx-recon o en un par con ventana por tiempo (ADLS, Kafka).",
+    "enabled": true,
+    "icon": "CalendarDays",
+    "issueFormTemplate": "gx-recon-validate-fecha.yml",
+    "label": "gx-recon-validate-fecha",
+    "name": "One-day validation"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "connect",
-    "description": "Create a connector, change its configuration or set its state: running, paused or stopped.",
-    "description_es": "Crea un conector, cambia su configuración o su estado: running, paused o stopped.",
-    "enabled": false,
-    "icon": "Plug",
-    "issueFormTemplate": "kafka-connector.yml",
-    "label": "kafka-connector",
-    "name": "Kafka Connector"
+    "category": "validation",
+    "description": "Free since/until window, ISO 8601 with zone, on the pairs with a time window (ADLS, Kafka).",
+    "description_es": "Ventana since/until libre, ISO 8601 con zona, en los pares con ventana por tiempo (ADLS, Kafka).",
+    "enabled": true,
+    "icon": "CalendarRange",
+    "issueFormTemplate": "gx-recon-validate-intervalo.yml",
+    "label": "gx-recon-validate-intervalo",
+    "name": "Interval validation"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "connect",
-    "description": "Change Connect workers: image, replicas, resources and probes.",
-    "description_es": "Cambios en los workers de Connect: imagen, réplicas, recursos y probes.",
-    "enabled": false,
-    "icon": "Cable",
-    "issueFormTemplate": "kafka-connect.yml",
-    "label": "kafka-connect",
-    "name": "Kafka Connect"
+    "category": "validation",
+    "description": "Fixed range of IDs on the pairs with an ID window (gx-recon, SQL Server, Kafka source, CSV).",
+    "description_es": "Rango fijo de IDs en los pares con ventana por ID (gx-recon, SQL Server, origen Kafka, CSV).",
+    "enabled": true,
+    "icon": "ListOrdered",
+    "issueFormTemplate": "gx-recon-validate-ids.yml",
+    "label": "gx-recon-validate-ids",
+    "name": "ID range validation"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "cluster",
-    "description": "Change the Kafka resource: version, metadataVersion, listeners or broker config.",
-    "description_es": "Cambios en el recurso Kafka: versión, metadataVersion, listeners o configuración del broker.",
-    "enabled": false,
-    "icon": "Server",
-    "issueFormTemplate": "kafka-cluster.yml",
-    "label": "kafka-cluster",
-    "name": "Kafka Cluster"
+    "category": "evidence",
+    "description": "Checks the signature and integrity of the evidence of a run.",
+    "description_es": "Comprueba la firma y la integridad de las evidencias de un run.",
+    "enabled": true,
+    "icon": "FileCheck",
+    "issueFormTemplate": "gx-recon-verify.yml",
+    "label": "gx-recon-verify",
+    "name": "Evidence verification"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "cluster",
-    "description": "Roles, replicas and storage of a node pool.",
-    "description_es": "Roles, réplicas y almacenamiento de un node pool.",
-    "enabled": false,
-    "icon": "Layers",
-    "issueFormTemplate": "kafka-node-pool.yml",
-    "label": "kafka-node-pool",
-    "name": "Kafka Node Pool"
+    "category": "evidence",
+    "description": "Tells whether an ID is among the incidents of a run, without showing data.",
+    "description_es": "Indica si un ID está en las incidencias de un run, sin mostrar datos.",
+    "enabled": true,
+    "icon": "Search",
+    "issueFormTemplate": "gx-recon-lookup.yml",
+    "label": "gx-recon-lookup",
+    "name": "ID lookup"
   },
   {
     "approvers": [
       "mhorcajada"
     ],
     "assignees": [],
-    "category": "cluster",
-    "description": "Cruise Control rebalance with approval. Requires Cruise Control enabled in the Kafka resource.",
-    "description_es": "Rebalanceo con Cruise Control y aprobación. Requiere Cruise Control activo en el recurso Kafka.",
-    "enabled": false,
-    "icon": "Scale",
-    "issueFormTemplate": "kafka-rebalance.yml",
-    "label": "kafka-rebalance",
-    "name": "Kafka Rebalance"
-  },
-  {
-    "approvers": [
-      "mhorcajada"
-    ],
-    "assignees": [],
-    "category": "integration",
-    "description": "HTTP/REST API to produce and consume from Kafka.",
-    "description_es": "API HTTP/REST para producir y consumir en Kafka.",
-    "enabled": false,
-    "icon": "Globe",
-    "issueFormTemplate": "kafka-bridge.yml",
-    "label": "kafka-bridge",
-    "name": "Kafka Bridge"
-  },
-  {
-    "approvers": [
-      "mhorcajada"
-    ],
-    "assignees": [],
-    "category": "integration",
-    "description": "Replication between Kafka clusters for migrations or DR.",
-    "description_es": "Replicación entre clusters de Kafka para migraciones o DR.",
-    "enabled": false,
-    "icon": "ArrowLeftRight",
-    "issueFormTemplate": "kafka-mirror-maker2.yml",
-    "label": "kafka-mirror-maker2",
-    "name": "Kafka MirrorMaker 2"
+    "category": "purge",
+    "description": "Dry-run purge of a PASSED gx-recon run less than 24 h old. Deletes nothing.",
+    "description_es": "Purga en dry-run de un run PASSED de gx-recon de menos de 24 h. No borra nada.",
+    "enabled": true,
+    "icon": "Eraser",
+    "issueFormTemplate": "gx-recon-purge.yml",
+    "label": "gx-recon-purge",
+    "name": "Dry-run purge"
   }
 ]
