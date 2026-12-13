@@ -4,7 +4,7 @@ import IssueOps from '../../data/issue-ops.json'
 import { Category } from './enums'
 
 /** Repository where the issues are opened and processed */
-export const RepositoryUrl = 'https://github.com/mhorcajada/helm-values-monitor'
+export const RepositoryUrl = 'https://github.com/mhorcajada/gx-recon'
 
 /**
  * Maintains the list of available IssueOps operations.

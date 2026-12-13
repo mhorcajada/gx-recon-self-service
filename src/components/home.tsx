@@ -13,10 +13,9 @@ import { useState } from 'react'
 
 export function Home({ brand }: { brand: Brand }) {
   const [visible, setVisible] = useState<Record<Category, boolean>>({
-    [Category.TOPICS_USERS]: true,
-    [Category.CONNECT]: true,
-    [Category.CLUSTER]: true,
-    [Category.INTEGRATION]: true
+    [Category.VALIDATION]: true,
+    [Category.EVIDENCE]: true,
+    [Category.PURGE]: true
   })
 
   const filteredIssueOps = AvailableIssueOps.filter(

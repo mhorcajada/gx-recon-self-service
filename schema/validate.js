@@ -8,7 +8,7 @@ const data = JSON.parse(
   fs.readFileSync(new URL('../data/issue-ops.json', import.meta.url), 'utf8')
 )
 
-// The issue forms live in the private repository mhorcajada/helm-values-monitor
+// The issue forms live in the private repository mhorcajada/gx-recon
 const validate = new Ajv({ allowUnionTypes: true }).compile(schema)
 if (!validate(data)) {
   throw new Error(`Invalid data/issue-ops.json: ${JSON.stringify(validate.errors, null, 2)}`)

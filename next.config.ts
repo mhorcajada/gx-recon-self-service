@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next'
 
-// GitHub Pages project site: https://mhorcajada.github.io/kafka-self-service/
-const basePath = '/kafka-self-service'
+// GitHub Pages project site: https://mhorcajada.github.io/gx-recon-self-service/
+const basePath = '/gx-recon-self-service'
 
 const nextConfig: NextConfig = {
   output: 'export',

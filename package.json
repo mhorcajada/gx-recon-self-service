@@ -1,6 +1,6 @@
 {
-  "name": "kafka-self-service-portal",
-  "description": "Self-service IssueOps portal for Strimzi resources",
+  "name": "gx-recon-self-service-portal",
+  "description": "Self-service IssueOps portal for gx-recon reconciliation runs",
   "version": "1.0.0",
   "private": true,
   "type": "module",

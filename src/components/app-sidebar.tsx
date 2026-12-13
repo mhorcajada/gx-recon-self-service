@@ -22,7 +22,7 @@ import { NavFooter } from './nav-footer'
 
 const footer = [
   {
-    name: 'mhorcajada/helm-values-monitor',
+    name: 'mhorcajada/gx-recon',
     url: RepositoryUrl,
     icon: MarkGithubIcon as LucideIcon
   }
